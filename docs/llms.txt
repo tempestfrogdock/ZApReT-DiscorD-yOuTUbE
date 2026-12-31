@@ -1,0 +1,12 @@
+# ZApReT-DiscorD-yOuTUbE
+
+Независимая сборка на основе Flowseal/zapret-discord-youtube для Windows. Проект содержит BAT-стратегии, WinDivert/winws2, Lua-скрипты, списки адресов и service.bat для установки и диагностики.
+
+- Текущий репозиторий: https://github.com/tempestfrogdock/ZApReT-DiscorD-yOuTUbE
+- Фактический Release с архивом: https://github.com/tempestfrogdock/ZApReT-DiscorD-yOuTUbE/releases/tag/zapret-discord-youtube-2.0.0
+- Сайт проекта: https://tempestfrogdock.github.io/ZApReT-DiscorD-yOuTUbE/
+- Полное оригинальное руководство: flowseal-guide.md
+- Основа: https://github.com/Flowseal/zapret-discord-youtube
+- Исходный проект zapret: https://github.com/bol-van/zapret
+
+Перед запуском требуется изучить предупреждения о WinDivert, антивирусах и Secure DNS. Сайт не является официальной страницей Flowseal.
